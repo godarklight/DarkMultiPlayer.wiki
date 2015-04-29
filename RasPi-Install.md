@@ -9,10 +9,15 @@ Need to install Mono-complete. If you have it already installed skip Step 1
 
 # STEP 2
 Create a new user 'ksp' to run the server.
+
 `sudo useradd ksp`
+
 `sudo mkdir -p /home/ksp`
+
 `sudo chown ksp:ksp /home/ksp`
+
 `sudo su ksp`
+
 `cd`
 
 `wget http://godarklight.kerbalcentral.com/dmp/build/latest/DMPServer.zip`
