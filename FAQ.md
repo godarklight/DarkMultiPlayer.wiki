@@ -1,0 +1,24 @@
+1. [[Synchronizing resourcemaps between players|FAQ#Synchronizing resourcemaps between players]]
+
+# Synchronizing resourcemaps between players
+
+Basically what works (but not perfect) is symlinking the files
+
+Collect the files you want shared among players in a common spot.<br>
+_I recommend Initial so new players get a sort of up to date version till you symlink them in the group_
+
+## Windows Method
+Goto the folder you keep all your copies you want shared<br>
+Shift+Rightclick the folder and 'open an command window here'<br>
+(mklink /h [sourcefile] [destinationfile])
+
+_So if your in DMPServer\Universe\Scenarios\Initial it would be something like:_<br>
+mklink /h ResourceScenario.txt ..\Username\ResourceScenario.txt<br>
+do this for all the users
+
+_File can't exist in destination or it will throw an error_<br>
+_/H is very important, dmpserver may crash if you forget !_
+
+_This is not flawless, if multiple people are working on scanning you may lose some progress but scenarios are saved every 30 seconds, just fear they are only read on login._
+_You can do this while the server runs, but progress loss my occur,
+it's recommended to only link offline players while it runs_
