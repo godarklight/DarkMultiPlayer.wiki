@@ -22,5 +22,5 @@ _File can't exist in destination or it will throw an error_<br>
 **Important to note:**<br>
 _This is not flawless, if multiple people are working on scanning you may lose some progress but scenarios are saved every 30 seconds, just fear they are only read on login._
 
-_You can do this while the server runs, but progress loss my occur,
+_You can do this while the server runs, but progress loss may occur,
 it's recommended to only link offline players while it runs_
