@@ -1,4 +1,13 @@
-1. [[Synchronizing resourcemaps between players|FAQ#Synchronizing resourcemaps between players]]
+1. [[Can I run KSP DarkMultiPlayer on Ubuntu/Debian|FAQ#Can I run KSP DarkMultiPlayer on Ubuntu/Debian]]
+2. [[Synchronizing resourcemaps between players|FAQ#Synchronizing resourcemaps between players]]
+
+# Can I run KSP DarkMultiPlayer on Ubuntu/Debian
+
+Short answer: Yes you can.
+Long answer: Yes, but you will need to install Mono (http://www.mono-project.com/docs/getting-started/install/linux/)
+
+Mono is the linux .net framework that is required to run applications developed in .net. For installation instructions you can follow the wiki-page here intended for the RasPi (https://github.com/godarklight/DarkMultiPlayer/wiki/RasPi-Install)
+
 
 # Synchronizing resourcemaps between players
 
